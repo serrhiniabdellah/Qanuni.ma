@@ -1,0 +1,21 @@
+{
+    "name": "Qanuni.ma",
+    "short_name": "Qanuni",
+    "description": "Votre assistant juridique marocain",
+    "theme_color": "#10b981",
+    "background_color": "#0f1117",
+    "display": "standalone",
+    "start_url": "/fr",
+    "icons": [
+        {
+            "src": "/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

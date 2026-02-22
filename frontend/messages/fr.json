@@ -1,0 +1,236 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "chat": "Assistant IA",
+    "education": "Apprendre",
+    "documents": "Documents",
+    "lawyers": "Avocats",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "logout": "Déconnexion",
+    "profile": "Mon profil"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Assistant juridique marocain",
+      "title": "Vos droits,",
+      "titleGold": "expliqués simplement",
+      "subtitle": "Posez vos questions juridiques et obtenez des réponses claires, sourcées sur le droit marocain. Gratuit pour commencer.",
+      "cta": "Poser une question gratuite",
+      "ctaSecondary": "Voir une démo",
+      "disclaimer": "Ceci n'est pas un avis juridique professionnel"
+    },
+    "profiles": {
+      "title": "Pour qui ?",
+      "student": {
+        "title": "Étudiant",
+        "description": "Comprenez le droit marocain avec des modules interactifs et des quiz gamifiés."
+      },
+      "entrepreneur": {
+        "title": "Entrepreneur",
+        "description": "Créez votre entreprise en toute sérénité. SARL, droit du travail, contrats."
+      },
+      "citizen": {
+        "title": "Citoyen",
+        "description": "Connaissez vos droits. Logement, famille, consommateur, procédures civiles."
+      }
+    },
+    "features": {
+      "title": "Tout ce dont vous avez besoin",
+      "ai": { "title": "Assistant IA Juridique", "desc": "Réponses sourcées sur les textes de loi marocains (Code du travail, Code de commerce, etc.)" },
+      "education": { "title": "Éducation Gamifiée", "desc": "Modules interactifs, quiz, XP et badges pour apprendre le droit comme un jeu" },
+      "documents": { "title": "Générateur de Documents", "desc": "Contrats de bail, mises en demeure, statuts SARL — générés en quelques clics" },
+      "lawyers": { "title": "Annuaire d'Avocats", "desc": "Trouvez un avocat certifié par ville et spécialité avec avis vérifiés" }
+    },
+    "stats": {
+      "questions": "Questions répondues",
+      "users": "Utilisateurs actifs",
+      "documents": "Documents générés",
+      "lawyers": "Avocats vérifiés"
+    },
+    "pricing": {
+      "title": "Choisissez votre plan",
+      "subtitle": "Commencez gratuitement, évoluez selon vos besoins",
+      "free": {
+        "name": "Gratuit",
+        "price": "0 MAD",
+        "period": "/mois",
+        "features": ["10 questions/mois", "2 documents/mois", "Accès aux modules de base"],
+        "cta": "Commencer gratuitement"
+      },
+      "student": {
+        "name": "Étudiant",
+        "price": "29 MAD",
+        "period": "/mois",
+        "features": ["Questions illimitées", "10 documents/mois", "Tous les modules", "Certificats"],
+        "cta": "Essai 7 jours gratuit",
+        "badge": "Populaire"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "99 MAD",
+        "period": "/mois",
+        "features": ["Tout illimité", "Documents prioritaires", "Support email", "API accès"],
+        "cta": "Essai 14 jours gratuit"
+      }
+    },
+    "testimonials": {
+      "title": "Ce qu'ils en disent"
+    },
+    "footer": {
+      "description": "La plateforme juridique de référence au Maroc.",
+      "disclaimer": "Qanuni.ma ne remplace pas un avocat. Les informations fournis sont à titre informatif uniquement.",
+      "links": {
+        "legal": "Mentions légales",
+        "privacy": "Confidentialité",
+        "terms": "CGU"
+      }
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Content de vous revoir",
+      "subtitle": "Accédez à votre assistant juridique",
+      "email": "Adresse email",
+      "password": "Mot de passe",
+      "forgot": "Mot de passe oublié ?",
+      "submit": "Se connecter",
+      "noAccount": "Pas encore de compte ?",
+      "register": "S'inscrire gratuitement",
+      "with": "Ou continuer avec"
+    },
+    "register": {
+      "title": "Créer votre compte",
+      "subtitle": "Rejoignez des milliers de marocains",
+      "name": "Nom complet",
+      "email": "Adresse email",
+      "password": "Mot de passe",
+      "profile": "Votre profil",
+      "submit": "Créer mon compte",
+      "hasAccount": "Déjà un compte ?",
+      "login": "Se connecter",
+      "profiles": {
+        "citizen": "Citoyen",
+        "student": "Étudiant",
+        "entrepreneur": "Entrepreneur"
+      }
+    }
+  },
+  "chat": {
+    "title": "Assistant Juridique",
+    "newChat": "Nouvelle conversation",
+    "placeholder": "Posez votre question juridique...",
+    "send": "Envoyer",
+    "thinking": "Réflexion en cours...",
+    "sources": "Sources",
+    "disclaimer": "Ceci n'est pas un avis juridique professionnel",
+    "suggestions": {
+      "title": "Suggestions",
+      "citizen": [
+        "Quels sont mes droits en tant que locataire ?",
+        "Comment déposer une plainte au tribunal ?",
+        "Quelle est la procédure de divorce au Maroc ?",
+        "Mes droits en cas de licenciement abusif"
+      ],
+      "student": [
+        "Quelles sont les sources du droit marocain ?",
+        "Expliquez-moi le Code du statut personnel",
+        "Comment fonctionne la procédure civile ?",
+        "Les principes du droit pénal marocain"
+      ],
+      "entrepreneur": [
+        "Comment créer une SARL au Maroc ?",
+        "Obligations de l'employeur au Maroc",
+        "Contrat de travail : clauses obligatoires",
+        "Droits d'auteur et propriété intellectuelle"
+      ]
+    },
+    "conversations": "Conversations",
+    "noConversations": "Aucune conversation",
+    "deleteConversation": "Supprimer",
+    "generateDoc": "Générer un document"
+  },
+  "education": {
+    "title": "Apprendre le droit",
+    "subtitle": "Modules interactifs sur le droit marocain",
+    "myProgress": "Ma progression",
+    "xp": "XP",
+    "streak": "Jours de suite",
+    "modules": "Modules",
+    "completed": "Complétés",
+    "startModule": "Commencer",
+    "continueModule": "Continuer",
+    "completedModule": "Terminé ✓",
+    "level": {
+      "DEBUTANT": "Débutant",
+      "INTERMEDIAIRE": "Intermédiaire",
+      "AVANCE": "Avancé"
+    },
+    "categories": {
+      "DROIT_TRAVAIL": "Droit du Travail",
+      "DROIT_COMMERCIAL": "Droit Commercial",
+      "DROIT_FAMILLE": "Droit de la Famille",
+      "DROIT_PENAL": "Droit Pénal",
+      "DROIT_IMMOBILIER": "Droit Immobilier",
+      "DROIT_CONSOMMATEUR": "Droit du Consommateur",
+      "PROCEDURE_CIVILE": "Procédure Civile"
+    },
+    "quiz": {
+      "next": "Suivant",
+      "submit": "Valider",
+      "correct": "Bonne réponse !",
+      "incorrect": "Mauvaise réponse",
+      "xpEarned": "XP gagnés",
+      "finish": "Terminer le module"
+    },
+    "leaderboard": "Classement",
+    "badges": "Badges"
+  },
+  "documents": {
+    "title": "Générateur de Documents",
+    "subtitle": "Créez vos documents juridiques en quelques minutes",
+    "selectType": "Choisir un type de document",
+    "generate": "Générer le document",
+    "download": "Télécharger PDF",
+    "preview": "Aperçu",
+    "history": "Mes documents",
+    "types": {
+      "CONTRAT_BAIL": "Contrat de Bail",
+      "MISE_EN_DEMEURE": "Mise en Demeure",
+      "LETTRE_RECLAMATION": "Lettre de Réclamation",
+      "CONTRAT_TRAVAIL": "Contrat de Travail",
+      "STATUTS_SARL": "Statuts de SARL"
+    }
+  },
+  "lawyers": {
+    "title": "Annuaire des Avocats",
+    "subtitle": "Trouvez un avocat certifié près de chez vous",
+    "search": "Rechercher par ville ou spécialité...",
+    "filter": "Filtrer",
+    "city": "Ville",
+    "specialty": "Spécialité",
+    "contact": "Contacter",
+    "whatsapp": "WhatsApp",
+    "noResults": "Aucun avocat trouvé",
+    "verified": "Vérifié",
+    "rating": "Avis",
+    "viewProfile": "Voir le profil"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "save": "Sauvegarder",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "all": "Tous",
+    "free": "Gratuit",
+    "perMonth": "/mois",
+    "new": "Nouveau",
+    "popular": "Populaire"
+  }
+}

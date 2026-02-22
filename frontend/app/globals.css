@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&family=Amiri:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0f1a;
+  --card: #131929;
+  --border: #1e2840;
+  --muted: #263045;
+  --ma-green: #006233;
+  --ma-green-light: #007a40;
+  --ma-red: #C1272D;
+  --ma-gold: #d4a574;
+  --ma-terracotta: #c75b39;
+  --ma-indigo: #1a5f7a;
+  --emerald: #10b981;
+  --gold: #f59e0b;
+  --text: #f1f5f9;
+  --text-muted: #8fa0be;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[dir='rtl'] body {
+  font-family: 'Noto Sans Arabic', 'Amiri', sans-serif;
+}
+
+/* Scrollbar with Moroccan accent */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { 
+  background: linear-gradient(180deg, var(--ma-green), var(--ma-green-light)); 
+  border-radius: 4px; 
+}
+::-webkit-scrollbar-thumb:hover { background: var(--ma-green-light); }
+
+/* Selection with Moroccan colors */
+::selection { background: rgba(0, 98, 51, 0.3); color: #4ade80; }
+
+/* Glass effect */
+.glass {
+  background: rgba(19, 25, 41, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(30, 40, 64, 0.85);
+}
+
+.glass-hover {
+  transition: all 0.2s ease;
+}
+.glass-hover:hover {
+  background: rgba(26, 31, 46, 0.9);
+  border-color: rgba(16, 185, 129, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 40px rgba(16, 185, 129, 0.1);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #007a40 0%, #10b981 60%, #34d399 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-gold {
+  background: linear-gradient(135deg, #f59e0b 0%, #fcd34d 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-morocco {
+  background: linear-gradient(135deg, #006233 0%, #10b981 50%, #C1272D 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glow effects */
+.glow-emerald {
+  box-shadow: 0 0 20px rgba(0, 98, 51, 0.4);
+}
+.glow-gold {
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+.glow-red {
+  box-shadow: 0 0 16px rgba(193, 39, 45, 0.3);
+}
+.glow-moroccan {
+  box-shadow: 0 0 30px rgba(0, 98, 51, 0.3), 0 0 60px rgba(193, 39, 45, 0.1);
+}
+
+/* Moroccan star logo mark */
+.logo-mark {
+  background: linear-gradient(135deg, #006233, #007a40);
+  box-shadow: 0 4px 16px rgba(0, 98, 51, 0.5);
+  position: relative;
+}
+.logo-mark::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 60%);
+}
+
+/* Button base */
+.btn-primary {
+  @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200;
+  background: linear-gradient(135deg, #006233, #059669);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 98, 51, 0.35);
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, #007a40, #10b981);
+  box-shadow: 0 6px 25px rgba(0, 98, 51, 0.45);
+}
+.btn-primary:active { transform: translateY(0); }
+
+.btn-gold {
+  @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #0f1117;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+}
+.btn-gold:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 25px rgba(245, 158, 11, 0.4);
+}
+
+.btn-outline {
+  @apply inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200;
+  background: transparent;
+  color: #10b981;
+  border: 1px solid rgba(0, 122, 64, 0.45);
+}
+.btn-outline:hover {
+  background: rgba(0, 98, 51, 0.12);
+  border-color: #10b981;
+}
+
+/* Card with Moroccan touch */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--ma-green), var(--ma-gold), var(--ma-red), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.card:hover {
+  border-color: rgba(16, 185, 129, 0.3);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+.card:hover::before {
+  opacity: 0.6;
+}
+
+/* Input */
+.input-base {
+  @apply w-full px-4 py-3 rounded-xl text-sm outline-none transition-all duration-200;
+  background: var(--muted);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.input-base::placeholder { color: var(--text-muted); }
+.input-base:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+/* Gradient border */
+.gradient-border {
+  position: relative;
+  border-radius: 16px;
+}
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, #10b981, #f59e0b);
+  z-index: -1;
+}
+
+/* Shimmer loading */
+.shimmer-bg {
+  background: linear-gradient(90deg, var(--card) 25%, var(--muted) 50%, var(--card) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Badge */
+.badge {
+  @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+.badge-emerald {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.badge-gold {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+.badge-red {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+.badge-blue {
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+.badge-moroccan {
+  background: linear-gradient(135deg, rgba(0, 98, 51, 0.15), rgba(193, 39, 45, 0.1));
+  color: #4ade80;
+  border: 1px solid rgba(0, 98, 51, 0.3);
+}
+
+/* Sidebar */
+.sidebar {
+  background: rgba(15, 17, 23, 0.95);
+  border-right: 1px solid var(--border);
+}
+
+/* Chat bubble */
+.chat-user {
+  background: linear-gradient(135deg, #059669, #047857);
+  border-radius: 18px 18px 4px 18px;
+}
+.chat-ai {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px 18px 18px 4px;
+}
+
+/* Progress bar */
+.xp-bar {
+  background: linear-gradient(90deg, #10b981, #f59e0b);
+  border-radius: 99px;
+  height: 8px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Morocco flag stripe - enhanced */
+.flag-stripe {
+  height: 4px;
+  background: linear-gradient(90deg, #C1272D 0%, #C1272D 50%, #006233 50%, #006233 100%);
+  position: relative;
+}
+.flag-stripe::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.1) 50%, transparent 100%);
+}
+
+/* Official seal ring */
+.seal-ring {
+  border: 2px solid rgba(0, 98, 51, 0.4);
+  box-shadow: 0 0 0 1px rgba(193, 39, 45, 0.15), inset 0 0 20px rgba(0, 98, 51, 0.1);
+}
+
+/* Section */
+.section { @apply py-20 px-4; }
+.container-xl { @apply max-w-7xl mx-auto; }
+
+/* RTL support */
+[dir='rtl'] .sidebar { border-right: none; border-left: 1px solid var(--border); }
+[dir='rtl'] .chat-user { border-radius: 18px 18px 18px 4px; }
+[dir='rtl'] .chat-ai { border-radius: 18px 18px 4px 18px; }
+
+/* Moroccan decorative patterns */
+.moroccan-pattern {
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(0, 98, 51, 0.05) 2px, transparent 2px),
+    radial-gradient(circle at 75% 75%, rgba(193, 39, 45, 0.05) 2px, transparent 2px);
+  background-size: 40px 40px;
+}
+
+/* Zellige-inspired card hover effect */
+.zellige-card {
+  position: relative;
+  transition: all 0.3s ease;
+}
+.zellige-card::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(45deg, var(--ma-green), var(--ma-gold), var(--ma-red), var(--ma-green));
+  background-size: 400% 400%;
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: gradient-shift 3s ease infinite;
+}
+.zellige-card:hover::after {
+  opacity: 0.5;
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Moroccan arch decoration */
+.moroccan-arch {
+  position: relative;
+}
+.moroccan-arch::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 40px;
+  border: 2px solid var(--ma-green);
+  border-bottom: none;
+  border-radius: 60px 60px 0 0;
+  opacity: 0.3;
+}
+
+/* Traditional Moroccan color accents */
+.text-ma-green { color: var(--ma-green); }
+.text-ma-red { color: var(--ma-red); }
+.text-ma-gold { color: var(--ma-gold); }
+.text-ma-terracotta { color: var(--ma-terracotta); }
+
+.bg-ma-green { background-color: var(--ma-green); }
+.bg-ma-red { background-color: var(--ma-red); }
+.bg-ma-gold { background-color: var(--ma-gold); }
+
+.border-ma-green { border-color: var(--ma-green); }
+.border-ma-red { border-color: var(--ma-red); }
+.border-ma-gold { border-color: var(--ma-gold); }
+
+/* Animated star decoration */
+.star-decoration {
+  animation: star-pulse 3s ease-in-out infinite;
+}
+
+@keyframes star-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+/* Moroccan tile border */
+.tile-border {
+  position: relative;
+}
+.tile-border::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--ma-green) 0px,
+    var(--ma-green) 20px,
+    var(--ma-gold) 20px,
+    var(--ma-gold) 40px,
+    var(--ma-red) 40px,
+    var(--ma-red) 60px
+  );
+  opacity: 0.5;
+}
